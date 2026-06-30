@@ -1,0 +1,1 @@
+worker: python swing_scanner_crypto.py
